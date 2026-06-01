@@ -1,0 +1,53 @@
+# .NET / WPF build output
+**/bin/
+**/obj/
+TestResults/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+
+# VS Code extension / Node.js output
+**/node_modules/
+**/out/
+**/.vscode-test/
+*.vsix
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Keep shared VS Code launch/tasks files, ignore personal settings
+**/.vscode/settings.json
+**/.vscode/*.local.json
+
+# Local publish and backup artifacts
+release/
+backup-*/
+publish/
+artifacts/
+
+# Local user config, cache, and status files
+.env
+.env.*
+!.env.example
+*.local
+*.local.json
+**/CodexStatusLamp/
+**/status.json
+**/*.status.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.cache
+*.bak
+*.old
+
+# Windows system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/

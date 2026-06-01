@@ -1,0 +1,56 @@
+{
+  "name": "codex-status-bridge-vscode",
+  "displayName": "Codex Status Bridge",
+  "description": "Bridge VS Code Codex status to Windows desktop status lamp.",
+  "version": "0.0.1",
+  "publisher": "local",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "*"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "codexStatusLamp.pickStatus",
+        "title": "Codex状态灯：选择状态"
+      },
+      {
+        "command": "codexStatusLamp.markRunning",
+        "title": "Codex状态灯：运行中（黄灯）"
+      },
+      {
+        "command": "codexStatusLamp.markWaiting",
+        "title": "Codex状态灯：需要确认（红灯）"
+      },
+      {
+        "command": "codexStatusLamp.markDone",
+        "title": "Codex状态灯：运行完成（绿灯）"
+      },
+      {
+        "command": "codexStatusLamp.markIdle",
+        "title": "Codex状态灯：空闲/未连接（灰灯）"
+      },
+      {
+        "command": "codexStatusLamp.openStatusFile",
+        "title": "Codex状态灯：打开状态文件"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "@types/vscode": "^1.85.0",
+    "@vscode/vsce": "^3.9.1",
+    "typescript": "^5.9.3"
+  }
+}

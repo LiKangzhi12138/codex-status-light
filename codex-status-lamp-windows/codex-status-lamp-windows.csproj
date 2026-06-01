@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>codex_status_lamp_windows</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <ApplicationIcon>Assets\codex-status-lamp.ico</ApplicationIcon>
+  </PropertyGroup>
+<ItemGroup>
+  <Resource Include="Assets\codex-status-lamp.ico" />
+</ItemGroup>
+</Project>
